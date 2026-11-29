@@ -1,6 +1,6 @@
 {
-  "versionCode": 194,
-  "versionName": "4.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.3.1.apk",
-  "notes": "4.3.1: Blackout now switches the driver display off (BYD Rest mode, driver display only) and keeps the aircon as you had it"
+  "versionCode": 195,
+  "versionName": "4.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.4.0.apk",
+  "notes": "4.4.0: four CarPlay views (BYD stock, CarPlay + HVAC, CarPlay + widgets, full screen top to bottom); smoother CarPlay \u2014 no wallpaper painted under it, BYD's screen no longer drawn underneath, surround read once a second; fewer car readings; lighter driver display and recording info bar"
 }
