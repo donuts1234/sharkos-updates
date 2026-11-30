@@ -1,6 +1,6 @@
 {
-  "versionCode": 195,
-  "versionName": "4.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.4.0.apk",
-  "notes": "4.4.0: four CarPlay views (BYD stock, CarPlay + HVAC, CarPlay + widgets, full screen top to bottom); smoother CarPlay \u2014 no wallpaper painted under it, BYD's screen no longer drawn underneath, surround read once a second; fewer car readings; lighter driver display and recording info bar"
+  "versionCode": 196,
+  "versionName": "4.4.1",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.4.1.apk",
+  "notes": "4.4.1: floating climate pill over Full screen CarPlay (temps, fan, seats, Home; stays or tucks away \u2014 Settings \u2192 CarPlay); Full screen CarPlay straight to the display (smoother) with black corners; Gap at the top is back. Reconnect your iPhone once."
 }
