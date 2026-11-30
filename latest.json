@@ -1,6 +1,6 @@
 {
-  "versionCode": 197,
-  "versionName": "4.4.2",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.4.2.apk",
-  "notes": "4.4.2: the top bar shows your range (learned from your drives) for battery, fuel and the total, instead of BYD's"
+  "versionCode": 198,
+  "versionName": "4.4.3",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.4.3.apk",
+  "notes": "4.4.3: no thin line along CarPlay's top edge when the gap at the top is set"
 }
