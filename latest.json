@@ -1,6 +1,6 @@
 {
-  "versionCode": 196,
-  "versionName": "4.4.1",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.4.1.apk",
-  "notes": "4.4.1: floating climate pill over Full screen CarPlay (temps, fan, seats, Home; stays or tucks away \u2014 Settings \u2192 CarPlay); Full screen CarPlay straight to the display (smoother) with black corners; Gap at the top is back. Reconnect your iPhone once."
+  "versionCode": 197,
+  "versionName": "4.4.2",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.4.2.apk",
+  "notes": "4.4.2: the top bar shows your range (learned from your drives) for battery, fuel and the total, instead of BYD's"
 }
