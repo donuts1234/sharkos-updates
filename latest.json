@@ -1,6 +1,6 @@
 {
-  "versionCode": 199,
-  "versionName": "4.4.4",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.4.4.apk",
-  "notes": "4.4.4: Gap at the top now moves CarPlay straight away; no extra black rows over CarPlay's top. Reconnect your iPhone after changing the gap."
+  "versionCode": 200,
+  "versionName": "4.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.5.0.apk",
+  "notes": "4.5.0: smoother recording (zero-copy, CarPlay stays smooth while SharkEYE records) \u00b7 A/C on the CarPlay climate pill \u00b7 Blackout also dims the driver display \u00b7 calls and warnings fill the full height of Build your own \u00b7 switch driver by phone"
 }
