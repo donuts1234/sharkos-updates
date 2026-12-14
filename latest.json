@@ -1,6 +1,6 @@
 {
-  "versionCode": 202,
-  "versionName": "4.6.1",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.6.1.apk",
-  "notes": "Car-off sentry test: sends the car-network hold the moment the car switches off (like BYD's own switch-off signal), re-sends every 4 s six times, and logs every 2 s for 40 s after switch-off."
+  "versionCode": 203,
+  "versionName": "4.6.2",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.6.2.apk",
+  "notes": "Car-off sentry test: when the car closes SharkOS at switch-off, SharkOS comes back and carries the test on (re-sends the car-network hold) instead of cancelling it."
 }
