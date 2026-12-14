@@ -1,6 +1,6 @@
 {
-  "versionCode": 200,
-  "versionName": "4.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.5.0.apk",
-  "notes": "4.5.0: smoother recording (zero-copy, CarPlay stays smooth while SharkEYE records) \u00b7 A/C on the CarPlay climate pill \u00b7 Blackout also dims the driver display \u00b7 calls and warnings fill the full height of Build your own \u00b7 switch driver by phone"
+  "versionCode": 201,
+  "versionName": "4.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.6.0.apk",
+  "notes": "New Home: Studio widget grid on your wallpaper \u2014 hold any widget to resize (Small/Wide/Tall/Big/Full), move, add or remove. New colour themes (Deep Sea Blue default) and real-looking 3D wallpapers. Tidier bar: one colour, switched-on buttons white. Tests: car-off sentry, people detection on the Sentry page, motor readings."
 }
