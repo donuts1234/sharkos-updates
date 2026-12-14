@@ -1,6 +1,6 @@
 {
-  "versionCode": 201,
-  "versionName": "4.6.0",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.6.0.apk",
-  "notes": "New Home: Studio widget grid on your wallpaper \u2014 hold any widget to resize (Small/Wide/Tall/Big/Full), move, add or remove. New colour themes (Deep Sea Blue default) and real-looking 3D wallpapers. Tidier bar: one colour, switched-on buttons white. Tests: car-off sentry, people detection on the Sentry page, motor readings."
+  "versionCode": 202,
+  "versionName": "4.6.1",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.6.1.apk",
+  "notes": "Car-off sentry test: sends the car-network hold the moment the car switches off (like BYD's own switch-off signal), re-sends every 4 s six times, and logs every 2 s for 40 s after switch-off."
 }
