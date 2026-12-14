@@ -1,6 +1,6 @@
 {
-  "versionCode": 204,
-  "versionName": "4.6.3",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.6.3.apk",
-  "notes": "Car-off sentry test: warning 2 min after switch-off; log shows backlight state"
+  "versionCode": 205,
+  "versionName": "4.6.4",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.6.4.apk",
+  "notes": "Car-off sentry test: warning shows in its own window when the screen wakes"
 }
