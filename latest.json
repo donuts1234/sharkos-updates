@@ -1,6 +1,6 @@
 {
-  "versionCode": 205,
-  "versionName": "4.6.4",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.6.4.apk",
-  "notes": "Car-off sentry test: warning shows in its own window when the screen wakes"
+  "versionCode": 206,
+  "versionName": "4.7.0",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.7.0.apk",
+  "notes": "New bar: colour temperature sliders, fan ring, new icons, one airflow button, and a new way to customise the bar"
 }
