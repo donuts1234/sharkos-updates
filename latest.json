@@ -1,6 +1,6 @@
 {
-  "versionCode": 208,
-  "versionName": "4.8.0",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.8.0.apk",
-  "notes": "Glass strip bar across the bottom; temperature wheel; tap the fan or a seat to turn that side's wheel into fan (Auto, Off, 1-7) or seat heat/cool for a few seconds; climate-off and linked/split shown on the wheels; faint warm/cool tint; same controls in CarPlay's pill; smoother pop-ups everywhere"
+  "versionCode": 209,
+  "versionName": "4.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.9.0.apk",
+  "notes": "4.9.0: light mode on both screens (follows the sun), screens bright by day and dimmed at night, Home as views (Controls, Climate, Energy beta, SharkEYE, Trips, CarPlay), bigger framed CarPlay, clear top bar with automatic text colour, more reliable driver display"
 }
