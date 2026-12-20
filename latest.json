@@ -1,6 +1,6 @@
 {
-  "versionCode": 209,
-  "versionName": "4.9.0",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.9.0.apk",
-  "notes": "4.9.0: light mode on both screens (follows the sun), screens bright by day and dimmed at night, Home as views (Controls, Climate, Energy beta, SharkEYE, Trips, CarPlay), bigger framed CarPlay, clear top bar with automatic text colour, more reliable driver display"
+  "versionCode": 210,
+  "versionName": "4.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.9.1.apk",
+  "notes": "4.9.1: light mode text fixed, main screen brightness by day/night, rounded corners in the CarPlay views"
 }
