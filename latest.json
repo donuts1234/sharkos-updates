@@ -1,6 +1,6 @@
 {
-  "versionCode": 210,
-  "versionName": "4.9.1",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.9.1.apk",
-  "notes": "4.9.1: light mode text fixed, main screen brightness by day/night, rounded corners in the CarPlay views"
+  "versionCode": 211,
+  "versionName": "4.9.2",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.9.2.apk",
+  "notes": "4.9.2: motor and engine readings with an on-screen Allow; light mode can Match BYD's light/dark setting"
 }
