@@ -1,6 +1,6 @@
 {
-  "versionCode": 215,
-  "versionName": "4.11.0",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.11.0.apk",
-  "notes": "Sentry with the car off: asks when you switch off (or in P), records to the USB drive. Driver display dims in 10 % steps."
+  "versionCode": 216,
+  "versionName": "4.11.1",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.11.1.apk",
+  "notes": "Sentry with the car off now records the whole time (nothing thrown away), restarts the cameras faster, and keeps clips when the car is bumped. Fuller log."
 }
