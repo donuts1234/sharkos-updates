@@ -1,6 +1,6 @@
 {
-  "versionCode": 214,
-  "versionName": "4.10.1",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.10.1.apk",
-  "notes": "4.10.1: main screen dims at night without a laptop (uses the Debugging grant)"
+  "versionCode": 215,
+  "versionName": "4.11.0",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.11.0.apk",
+  "notes": "Sentry with the car off: asks when you switch off (or in P), records to the USB drive. Driver display dims in 10 % steps."
 }
