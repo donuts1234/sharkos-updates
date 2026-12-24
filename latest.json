@@ -1,6 +1,6 @@
 {
-  "versionCode": 216,
-  "versionName": "4.11.1",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.11.1.apk",
-  "notes": "Sentry with the car off now records the whole time (nothing thrown away), restarts the cameras faster, and keeps clips when the car is bumped. Fuller log."
+  "versionCode": 218,
+  "versionName": "4.13.0",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.13.0.apk",
+  "notes": "4.13.0: cameras run inside SharkOS (no separate helper), blind-spot camera on the driver display, sleep restart, Upload logs for Claude"
 }
