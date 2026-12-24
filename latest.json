@@ -1,6 +1,6 @@
 {
-  "versionCode": 219,
-  "versionName": "4.13.1",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.13.1.apk",
-  "notes": "Cameras handled the same way as Sharkify: only the cameras needed, opened one at a time (front and rear first), no BYD AVM binding. Left camera on the left, reverse camera, no border or labels; blind-spot and reverse work whether recording or not."
+  "versionCode": 220,
+  "versionName": "4.13.2",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.13.2.apk",
+  "notes": "Cameras back: SharkOS keeps BYD's camera service connected again (keeps the cameras powered) and opens all four cameras together."
 }
