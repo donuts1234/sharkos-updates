@@ -1,6 +1,6 @@
 {
-  "versionCode": 218,
-  "versionName": "4.13.0",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.13.0.apk",
-  "notes": "4.13.0: cameras run inside SharkOS (no separate helper), blind-spot camera on the driver display, sleep restart, Upload logs for Claude"
+  "versionCode": 219,
+  "versionName": "4.13.1",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.13.1.apk",
+  "notes": "Cameras handled the same way as Sharkify: only the cameras needed, opened one at a time (front and rear first), no BYD AVM binding. Left camera on the left, reverse camera, no border or labels; blind-spot and reverse work whether recording or not."
 }
