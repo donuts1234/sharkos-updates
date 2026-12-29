@@ -1,6 +1,6 @@
 {
-  "versionCode": 220,
-  "versionName": "4.13.2",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.13.2.apk",
-  "notes": "Cameras back: SharkOS keeps BYD's camera service connected again (keeps the cameras powered) and opens all four cameras together."
+  "versionCode": 222,
+  "versionName": "4.13.4",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.13.4.apk",
+  "notes": "Reverse: SharkOS lets go of the cameras so BYD's reverse view stays smooth. Blind-spot views smoother (own surface + draw thread), left and right cameras open again, indicators and gear now reach the camera part."
 }
