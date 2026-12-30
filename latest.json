@@ -1,6 +1,6 @@
 {
-  "versionCode": 223,
-  "versionName": "4.14.0",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.0.apk",
-  "notes": "4.14.0: new Sound page (15-band equaliser with smooth bass boost, presets, balance/fader, louder with speed) + Full driver display test (Settings \u2192 Driver display)"
+  "versionCode": 224,
+  "versionName": "4.14.1",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.1.apk",
+  "notes": "Hidden driver display views test (Settings \u2192 Driver display); accessibility test removed"
 }
