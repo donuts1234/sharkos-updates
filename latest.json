@@ -1,6 +1,6 @@
 {
-  "versionCode": 231,
-  "versionName": "4.14.8",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.8.apk",
-  "notes": "Driver display style test (Settings \u2192 Driver display): Classic/Tech/Fashion/Simple + Denza look. Removes the old driver display test pages."
+  "versionCode": 232,
+  "versionName": "4.14.9",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.9.apk",
+  "notes": "Chime and indicator sound test (Settings \u2192 Driver display): Standard / Brand."
 }
