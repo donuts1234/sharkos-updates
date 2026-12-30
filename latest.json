@@ -1,6 +1,6 @@
 {
-  "versionCode": 229,
-  "versionName": "4.14.6",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.6.apk",
-  "notes": "4.14.6: test BYD's own driver display cards (song, lyrics line, call, turn) + three odd switches"
+  "versionCode": 231,
+  "versionName": "4.14.8",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.8.apk",
+  "notes": "Driver display style test (Settings \u2192 Driver display): Classic/Tech/Fashion/Simple + Denza look. Removes the old driver display test pages."
 }
