@@ -1,6 +1,6 @@
 {
-  "versionCode": 226,
-  "versionName": "4.14.3",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.3.apk",
-  "notes": "Faster updates: SharkOS sees a new version straight away"
+  "versionCode": 227,
+  "versionName": "4.14.4",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.4.apk",
+  "notes": "Driver display view test: pick any view number 0-255 and send SharkOS's picture in sizes 1-6 so every view has something to show"
 }
