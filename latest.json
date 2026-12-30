@@ -1,6 +1,6 @@
 {
-  "versionCode": 224,
-  "versionName": "4.14.1",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.1.apk",
-  "notes": "Hidden driver display views test (Settings \u2192 Driver display); accessibility test removed"
+  "versionCode": 225,
+  "versionName": "4.14.2",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.2.apk",
+  "notes": "Hidden views test: SharkOS stays hands-off while it runs"
 }
