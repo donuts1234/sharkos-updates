@@ -1,6 +1,6 @@
 {
-  "versionCode": 227,
-  "versionName": "4.14.4",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.4.apk",
-  "notes": "Driver display view test: pick any view number 0-255 and send SharkOS's picture in sizes 1-6 so every view has something to show"
+  "versionCode": 228,
+  "versionName": "4.14.5",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.5.apk",
+  "notes": "Driver display settings test: theme, middle of the display, road picture, acceleration timer (Settings > Driver display)"
 }
