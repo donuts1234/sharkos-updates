@@ -1,6 +1,6 @@
 {
-  "versionCode": 228,
-  "versionName": "4.14.5",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.5.apk",
-  "notes": "Driver display settings test: theme, middle of the display, road picture, acceleration timer (Settings > Driver display)"
+  "versionCode": 229,
+  "versionName": "4.14.6",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.6.apk",
+  "notes": "4.14.6: test BYD's own driver display cards (song, lyrics line, call, turn) + three odd switches"
 }
