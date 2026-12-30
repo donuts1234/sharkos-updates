@@ -1,6 +1,6 @@
 {
-  "versionCode": 232,
-  "versionName": "4.14.9",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.9.apk",
-  "notes": "Chime and indicator sound test (Settings \u2192 Driver display): Standard / Brand."
+  "versionCode": 233,
+  "versionName": "4.14.10",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.10.apk",
+  "notes": "Chime test: more routes (BYD indicator sound setting, chime type, body computer sound)."
 }
