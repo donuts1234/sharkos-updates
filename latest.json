@@ -1,6 +1,6 @@
 {
-  "versionCode": 233,
-  "versionName": "4.14.10",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.10.apk",
-  "notes": "Chime test: more routes (BYD indicator sound setting, chime type, body computer sound)."
+  "versionCode": 234,
+  "versionName": "4.14.11",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.11.apk",
+  "notes": "Small map on the driver display that stays (card, setting, bar/Quick control); small map can show BYD's map or SharkOS's picture; position grid"
 }
