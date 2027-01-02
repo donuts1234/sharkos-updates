@@ -1,6 +1,6 @@
 {
-  "versionCode": 235,
-  "versionName": "4.14.12",
-  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.12.apk",
-  "notes": "Music in the driver display's small map (cover colours, cover, song, progress)"
+  "versionCode": 236,
+  "versionName": "4.14.13",
+  "apkUrl": "https://raw.githubusercontent.com/donuts1234/sharkos-updates/main/apk/SharkOS-4.14.13.apk",
+  "notes": "Small map: SharkOS's picture now switches into the small map (no more fight with full map); position grid crash fixed"
 }
